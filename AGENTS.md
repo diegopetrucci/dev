@@ -8,9 +8,9 @@
 - `_site/` is the generated output from Jekyll builds; avoid manual edits here.
 
 ## Build, Test, and Development Commands
-- Ruby 3.4.12 is required. With `chruby`, install it via `ruby-install ruby 3.4.12` if needed.
+- Ruby 3.4.13 is required. With `chruby`, install it via `ruby-install ruby 3.4.13` if needed.
 - The documented workflow assumes Homebrew, `chruby`, and `ruby-install` are already available.
-- Load `chruby` in your shell before running commands, for example `source "$(brew --prefix chruby)/share/chruby/chruby.sh" && chruby 3.4.12`. If you also load `auto.sh`, the repo’s `.ruby-version` will auto-select Ruby 3.4.12.
+- Load `chruby` in your shell before running commands, for example `source "$(brew --prefix chruby)/share/chruby/chruby.sh" && chruby 3.4.13`. If you also load `auto.sh`, the repo’s `.ruby-version` will auto-select Ruby 3.4.13.
 - `bundle check || bundle install` installs Ruby gems only when needed.
 - `bundle exec jekyll build` produces the static site in `_site/`.
 - `bundle exec jekyll serve --livereload` runs the local dev server and rebuilds on changes.
