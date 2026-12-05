@@ -2,7 +2,7 @@ title: diegopetrucci/dev
 email: ""
 description: >-
   Notes on AI agents, developer workflows, and practical experiments from real projects.
-url: "https://diegopetrucci.github.io"
+url: "https://www.diegopetrucci.it"
 baseurl: "/dev"
 author:
   name: "Diego Petrucci"
@@ -21,7 +21,7 @@ author:
       url: "https://www.linkedin.com/in/diegopetrucci/"
     - label: "Feed"
       icon: "fas fa-fw fa-rss-square"
-      url: "https://diegopetrucci.github.io/dev/feed.xml"
+      url: "https://www.diegopetrucci.it/dev/feed.xml"
 remote_theme: "mmistakes/minimal-mistakes@4.28.1"
 plugins:
   - jekyll-feed
